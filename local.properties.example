@@ -1,0 +1,3 @@
+sdk.dir=C:\\Users\\NAME\\AppData\\Local\\Android\\Sdk
+# or on Linux:
+# sdk.dir=/home/USER/Android/Sdk

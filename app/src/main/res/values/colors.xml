@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#1565C0</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#D6E3FF</color>
+    <color name="ic_bg">#1565C0</color>
+    <color name="status_ok">#1B5E20</color>
+    <color name="status_bad">#B71C1C</color>
+</resources>
